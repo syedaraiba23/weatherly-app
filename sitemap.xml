@@ -1,0 +1,120 @@
+[file name]: sitemap.xml
+[file content begin]
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+    
+    <!-- Weatherly Website Sitemap -->
+    <!-- Generated: January 2025 -->
+    <!-- This sitemap helps search engines index the Weatherly weather application -->
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/sitemap.html</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/sitemap.xml</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/readme.txt</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/robots.txt</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.2</priority>
+    </url>
+    
+    <!-- Dynamic city pages (conceptual - for future expansion) -->
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=islamabad</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=karachi</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=lahore</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=newyork</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=london</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=tokyo</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=paris</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=sydney</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=dubai</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://weatherly-tempcast.netlify.app/index.html?city=mumbai</loc>
+        <lastmod>2025-01-15</lastmod>
+        <changefreq>hourly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+</urlset>
+[file content end]

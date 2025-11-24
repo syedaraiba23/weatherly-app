@@ -1,0 +1,202 @@
+[file name]: sitemap.html
+[file content begin]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly Sitemap | Site Structure</title>
+    <style>
+        :root {
+            --primary: #0066FF;
+            --primary-dark: #0052CC;
+            --surface: rgba(255, 255, 255, 0.08);
+            --text-primary: #FFFFFF;
+            --text-secondary: rgba(255, 255, 255, 0.8);
+            --gradient-secondary: linear-gradient(135deg, #001233, #001F3F, #003366);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--gradient-secondary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--surface);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(20px);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1em;
+        }
+        
+        .sitemap-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+        
+        .sitemap-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .sitemap-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .sitemap-item h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.3em;
+        }
+        
+        .sitemap-item p {
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+        
+        .sitemap-link {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+        
+        .sitemap-link:hover {
+            background: var(--primary-dark);
+        }
+        
+        .xml-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .xml-link {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--text-primary);
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .xml-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-secondary);
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .xml-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🌤️</div>
+            <h1>Weatherly Sitemap</h1>
+            <p class="subtitle">Complete site structure and navigation guide</p>
+        </div>
+        
+        <ul class="sitemap-list">
+            <li class="sitemap-item">
+                <h3>Homepage - Weather Dashboard</h3>
+                <p>Main weather application with real-time forecasts, current conditions, and city search functionality.</p>
+                <a href="index.html" class="sitemap-link">Visit Homepage</a>
+            </li>
+            
+            <li class="sitemap-item">
+                <h3>XML Sitemap</h3>
+                <p>Machine-readable sitemap for search engines to better index the website content.</p>
+                <a href="sitemap.xml" class="sitemap-link">View XML Sitemap</a>
+            </li>
+            
+            <li class="sitemap-item">
+                <h3>Robots.txt</h3>
+                <p>Instructions for web crawlers and search engine bots on how to interact with the site.</p>
+                <a href="robots.txt" class="sitemap-link">View Robots.txt</a>
+            </li>
+            
+            <li class="sitemap-item">
+                <h3>Documentation</h3>
+                <p>Complete project documentation including setup instructions and technical details.</p>
+                <a href="readme.txt" class="sitemap-link">View Documentation</a>
+            </li>
+        </ul>
+        
+        <div class="xml-links">
+            <a href="sitemap.xml" class="xml-link">📄 XML Sitemap</a>
+            <a href="robots.txt" class="xml-link">🤖 Robots.txt</a>
+            <a href="readme.txt" class="xml-link">📖 Documentation</a>
+            <a href="index.html" class="xml-link">🏠 Back to Weatherly</a>
+        </div>
+        
+        <div class="footer">
+            <p>Weatherly &copy; 2025 - Simple. Real. Weather.</p>
+            <p>Last updated: January 2025</p>
+        </div>
+    </div>
+</body>
+</html>
+[file content end]

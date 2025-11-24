@@ -1,0 +1,100 @@
+[file name]: robots.txt
+[file content begin]
+# Weatherly Robots.txt
+# This file provides instructions to web crawlers and search engine bots
+# Generated: January 2025
+
+User-agent: *
+Allow: /
+
+# Main sitemap location
+Sitemap: https://weatherly-tempcast.netlify.app/sitemap.xml
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 1
+
+# Allow social media crawlers
+User-agent: FacebookExternalHit
+Allow: /
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 1
+
+# Allow AI and research crawlers
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 2
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Applebot
+Allow: /
+Crawl-delay: 1
+
+# Disallow aggressive crawlers
+User-agent: MJ12bot
+Crawl-delay: 5
+
+User-agent: AhrefsBot
+Crawl-delay: 5
+
+User-agent: SemrushBot
+Crawl-delay: 5
+
+# Specific directives for Weatherly application
+
+# Allow crawling of all weather pages
+Allow: /index.html
+Allow: /index.html?city=
+Allow: /index.html?country=
+
+# Allow access to documentation and sitemaps
+Allow: /sitemap.html
+Allow: /sitemap.xml
+Allow: /readme.txt
+Allow: /robots.txt
+
+# Allow JavaScript and CSS for proper rendering
+Allow: /script.js
+Allow: /*.css
+
+# Crawl delay for all bots (be respectful to server)
+Crawl-delay: 1
+
+# Specific disallow rules (none currently, all content is public)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# End of Weatherly robots.txt
+[file content end]
